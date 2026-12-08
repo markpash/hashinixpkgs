@@ -2,10 +2,10 @@
 
 lib.attrsets.mapAttrs'
   (
-    version: { go, sha256, vendorHash }:
+    version: { go, sha256, vendorHash, extraTags ? [ ] }:
     lib.attrsets.nameValuePair ("consul_" + (builtins.replaceStrings [ "." ] [ "_" ] version)) (
       (import ./consul.nix) {
-        inherit lib fetchFromGitHub version sha256 vendorHash;
+        inherit lib fetchFromGitHub version sha256 vendorHash extraTags;
         buildGoModule = pkgs.buildGoModule.override { go = pkgs.buildPackages.${go}; };
       }
     )

@@ -1,6 +1,6 @@
-{ lib, buildGoModule, fetchFromGitHub, version , sha256 , vendorHash }:
+{ lib, buildGoModule, fetchFromGitHub, version , sha256 , vendorHash, extraTags ? [ ] }:
 
-buildGoModule rec {
+buildGoModule (rec {
   pname = "consul";
   inherit version;
 
@@ -28,4 +28,6 @@ buildGoModule rec {
     homepage = "https://github.com/hashicorp/consul";
     license = lib.licenses.mpl20;
   };
-}
+} // lib.optionalAttrs (extraTags != [ ]) {
+  tags = extraTags;
+})
