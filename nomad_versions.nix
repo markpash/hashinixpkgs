@@ -11,6 +11,7 @@ lib.attrsets.mapAttrs'
     )
   )
 {
+  "1.11.3" = { go = "go_1_27"; sha256 = "sha256-J+w53HlMlrXX5yKjDYhf3rSGt1pmOyNcPlOqyUrkLWE="; vendorHash = "sha256-67etQUjcPXz4VVpNXLVusQlEybxEqKfYQcNTNL4X8bA="; extraTags = [ "hashicorpmetrics" ]; };
   "1.11.2" = { go = "go_1_27"; sha256 = "sha256-0COOOLOwoKk9YTUCG1pTc5GIOS9vjUYV1+IHTfzeKjo="; vendorHash = "sha256-6pvbh+D/q0IlZc2NxSnMu3C0eLwHWjEUTknpnUBsv9w="; extraTags = [ "hashicorpmetrics" ]; };
   "1.11.1" = { go = "go_1_27"; sha256 = "sha256-xP3wSxDo59hme9G4+ATfGD0LTdf11+c/cSfPoKfeBLc="; vendorHash = "sha256-CXWaEwJCKzggyCrHsa+PrLnQNQKI8G14uWno2NAvOwU="; extraTags = [ "hashicorpmetrics" ]; };
   "1.11.0" = { go = "go_1_27"; sha256 = "sha256-ETC9zJVup/BLivsBWVez5/OLpl7cjdlIRACVK9ga3Io="; vendorHash = "sha256-WqGWEjaPicpmkARSEQ/bqw8+GSemh1fcM3pb4BGjZpU="; extraTags = [ "hashicorpmetrics" ]; };
