@@ -11,6 +11,7 @@ lib.attrsets.mapAttrs'
     )
   )
 {
+  "2.1.1" = { go = "go_1_27"; sha256 = "sha256-Cv6fe8AKNuTNAJYmNI6mgxP9NvVzGizZIYbUVVm8Olw="; vendorHash = "sha256-d8PfBcwz/7Pi6nRhnKNpRkCDxqXMzw9graSa4AkB76A="; };
   "2.1.0" = { go = "go_1_27"; sha256 = "sha256-x0DP2F6Iko1q+OdwNBHeX5pGnR9/Fwe4U2kcSihFyp0="; vendorHash = "sha256-J8zt2eEdRqu/tpYvfvgPRaa/cCJfUvqf6HNEfbvk0l4="; };
 
   "2.0.7" = { go = "go_1_27"; sha256 = "sha256-JOcN8Xyey84R2oA1lr9f6k/aNY1AJreig3fP3IM9C1M="; vendorHash = "sha256-5/ziFzfTgjtvRWCEZoRQMA+1BeAwJwWV9R5C4jSFuPA="; };
