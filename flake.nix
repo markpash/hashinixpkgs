@@ -10,13 +10,13 @@
     perSystem = { pkgs, lib, ... }: {
       packages =
         let
-          buildGoModule = (pkgs.buildGoModule.override {
-            go = pkgs.buildPackages.go_1_25;
-          });
           fetchFromGitHub = pkgs.fetchFromGitHub;
         in
-        ((import ./nomad_versions.nix) { inherit lib buildGoModule fetchFromGitHub; }) //
-        ((import ./consul_versions.nix) { inherit lib buildGoModule fetchFromGitHub; });
+        ((import ./nomad_versions.nix) {
+          inherit lib fetchFromGitHub;
+          buildGoModule = pkgs.buildGoModule.override { go = pkgs.buildPackages.go_1_27; };
+        }) //
+        ((import ./consul_versions.nix) { inherit lib pkgs fetchFromGitHub; });
     };
   };
 
