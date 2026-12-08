@@ -1,4 +1,4 @@
-{ lib, buildGoModule, fetchFromGitHub, version , sha256 , vendorHash }:
+{ lib, buildGoModule, fetchFromGitHub, version , sha256 , vendorHash, extraTags ? [ ] }:
 
 buildGoModule rec {
   pname = "nomad";
@@ -20,7 +20,7 @@ buildGoModule rec {
     "-X github.com/hashicorp/nomad/version.GitCommit=${version}"
   ];
 
-  tags = [ "ui" "release" ];
+  tags = [ "ui" "release" ] ++ extraTags;
 
   doCheck = false;
 
